@@ -227,5 +227,9 @@ If you encounter any issues or have questions:
 - [ ] Integration with cloud storage
 
 ---
+## OUTPUT:
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/2fdab403-878a-4062-80b8-85344d798f48" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/51784cff-fc3a-4a30-a429-7a504ed7e7a1" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/8376b549-81d4-4ba3-9a89-6fbc49c5b9aa" />
 
 **Built with ❤️ using React, TypeScript, and Supabase**
